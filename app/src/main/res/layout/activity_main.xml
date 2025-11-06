@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vertical ScrollView example"
+        android:textSize="18sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:textColor="#888888" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/textTitle"
+        android:layout_marginTop="10dp"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- 20 przycisków -->
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 1" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 2" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 3" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 4" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 5" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 6" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 7" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 8" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 9" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 10" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 11" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 12" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 13" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 14" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 15" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 16" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 17" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 18" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 19" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BUTTON 20" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
